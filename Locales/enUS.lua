@@ -310,6 +310,7 @@ AUCTIONATOR_LOCALES.enUS = function()
   L["SKIP"] = "Skip"
   L["PREVIOUS"] = "Previous"
   L["DEPOSIT"] = "Deposit:"
+  L["VENDOR_PRICE"] = "Vendor Price:"
   L["TOTAL_PRICE"] = "Total Price:"
   L["TOTAL_PRICE_PLAIN"] = "Total Price"
   L["CONFIRM_POST_LOW_PRICE"] = "The price of %s looks a bit low. Are you sure you want to post at that price?"

@@ -143,11 +143,28 @@
         </FontString>
       </Layer>
 
+      <Layer level="BACKGROUND">
+        <FontString inherits="GameFontNormal" parentKey="Vendor" Text="AUCTIONATOR_L_VENDOR_PRICE">
+          <Anchors>
+            <Anchor point="TOPLEFT" relativePoint="BOTTOMLEFT" relativeKey="$parent.DepositPrice"/>
+          </Anchors>
+        </FontString>
+      </Layer>
+
+      <Layer level="BACKGROUND">
+        <FontString inherits="GameFontHighlight" parentKey="VendorPrice">
+          <Size y="25" />
+          <Anchors>
+            <Anchor point="TOPLEFT" relativePoint="BOTTOMLEFT" relativeKey="$parent.Vendor"/>
+          </Anchors>
+        </FontString>
+      </Layer>
+
         <!-- Total price (money display [non editable]) -->
       <Layer level="BACKGROUND">
         <FontString inherits="GameFontNormal" parentKey="Total" Text="AUCTIONATOR_L_TOTAL_PRICE">
           <Anchors>
-            <Anchor point="TOPLEFT" relativePoint="BOTTOMLEFT" relativeKey="$parent.DepositPrice"/>
+            <Anchor point="TOPLEFT" relativePoint="BOTTOMLEFT" relativeKey="$parent.VendorPrice"/>
           </Anchors>
         </FontString>
       </Layer>

@@ -205,6 +205,9 @@ function AuctionatorSaleItemMixin:OnUpdate()
   )
 
   self.DepositPrice:SetText(GetMoneyString(self:GetDeposit(), true))
+  if self.itemInfo.vendorPrice ~= nil then
+    self.VendorPrice:SetText(GetMoneyString(self.itemInfo.vendorPrice * self:GetStackSize() * self:GetNumStacks(), true))
+  end
   self:UpdatePostButtonState()
   self:UpdateSkipButtonState()
 end
@@ -318,6 +321,7 @@ function AuctionatorSaleItemMixin:ReceiveEvent(event, ...)
 
       item:ContinueOnItemLoad(function()
         itemInfo.stackSize = select(8, C_Item.GetItemInfo(itemInfo.itemLink))
+        itemInfo.vendorPrice = select(11, C_Item.GetItemInfo(itemInfo.itemLink))
         self.itemInfo = itemInfo
 
         self:Update()
@@ -482,6 +486,7 @@ function AuctionatorSaleItemMixin:UpdateForNoItem()
 
   self.DepositPrice:SetText(GetMoneyString(0))
   self.TotalPrice:SetText(GetMoneyString(0))
+  self.VendorPrice:SetText(GetMoneyString(0))
 end
 
 local groupDurationToRadioDuration = {
